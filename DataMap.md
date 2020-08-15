@@ -110,7 +110,7 @@ A "bare" for loop can also be used if the fields are named differently.
 
 ```haxe
 final customer : Customer = dataMap(person, {
-    programs: for(p in person.allPrograms) {
+    programs: for(p in person.programs) {
         id: Same
     }
 })
