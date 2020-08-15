@@ -1,1 +1,1 @@
-This will link to the dataMap feature of DataClass.
+This wiki is mainly for documenting [DataMap](https://github.com/ciscoheat/dataclass/wiki/DataMap), please check it out.
