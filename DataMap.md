@@ -59,7 +59,7 @@ DataMap is a part of [DataClass](https://github.com/ciscoheat/dataclass).
 
 ### "Same" keyword
 
-The most obvious is that you can now use `Same` to refer to the field of the looped variable.
+The most obvious is that you can now use `Same` to refer to the field of the currently mapped variable.
 
 ```haxe
 final customer : Customer = dataMap(person, {
