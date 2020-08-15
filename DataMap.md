@@ -120,7 +120,7 @@ Transforms into the same as above.
 
 ### Array comprehension, keyValueIterator
 
-When iterating on key-values, the `value` part of the for syntax is used for `Same` substitution:
+When iterating on key-values, the value part of the for syntax is used for `Same` substitution:
 
 ```haxe
 programs: for(key => program in person.programs) {
@@ -148,4 +148,4 @@ programs: p -> new Program({
 })
 ```
 
-(Note that when using [structInit](https://code.haxe.org/category/beginner/declare-classes-with-structinit.html), autocompletion will work.)
+(Note that when using [structInit](https://code.haxe.org/category/beginner/declare-classes-with-structinit.html), autocompletion will work though.)
