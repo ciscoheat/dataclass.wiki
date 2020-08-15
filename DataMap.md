@@ -6,7 +6,7 @@ Mapping data between objects can result in quite verbose code, even with Haxe's 
 public function toCustomer(person : Person) : Customer {
     return new Customer({
         _id: person._id,
-        name: person.name,
+        name: '${person.firstName} ${person.lastName}',
         programs: [for(p in person.programs) new Program({
             name: p.name,
             supersets: [for(s in p.sets) new SuperSet({
@@ -32,7 +32,7 @@ import dataclass.DataMap.dataMap as dataMap;
 public function toCustomer(person : Person) : Customer
     return dataMap(person, {
         id: Same,
-        name: Same,
+        name: '${person.firstName} ${person.lastName}',
         programs: p -> {
             name: Same,
             supersets: for(s in p.sets) {
