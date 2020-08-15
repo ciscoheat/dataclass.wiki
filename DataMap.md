@@ -1,4 +1,4 @@
-Mapping data between objects can result in quite verbose code, even with Haxe's convenient [array comprehension](https://haxe.org/manual/lf-array-comprehension.html). DataMap is a small macro for cutting down on characters and making things more obvious.
+Mapping data between objects can result in quite verbose code, even with Haxe's convenient [array comprehension](https://haxe.org/manual/lf-array-comprehension.html). DataMap is a small macro for cutting down on characters and making the data structure more obvious.
 
 ## With DataMap, you can alleviate this
 
@@ -27,6 +27,8 @@ public function toCustomer(person : Person) : Customer {
 ## Into this
 
 ```haxe
+import dataclass.DataMap.dataMap as dataMap;
+
 public function toCustomer(person : Person) : Customer
 	return dataMap(person, {
 		_id: Same,
@@ -34,7 +36,7 @@ public function toCustomer(person : Person) : Customer
 		programs: p -> {
 			name: Same,
 			supersets: (s, sets) -> {
-				_id: s._id,
+				_id: Same,
 				reps: SameInt,
 				exercises: e -> {
 					sets: SameInt,
@@ -46,3 +48,4 @@ public function toCustomer(person : Person) : Customer
 		}
 	});
 ```
+
