@@ -30,22 +30,22 @@ public function toCustomer(person : Person) : Customer {
 import dataclass.DataMap.dataMap as dataMap;
 
 public function toCustomer(person : Person) : Customer
-	return dataMap(person, {
-		_id: Same,
-		name: Same,
-		programs: p -> {
-			name: Same,
-			supersets: (s, sets) -> {
-				_id: Same,
-				reps: SameInt,
-				exercises: e -> {
-					sets: SameInt,
-					reps: Same,
-					extrainfo: Same,
-					exerciseTemplateId: Same
-				}
-			}
-		}
-	});
+    return dataMap(person, {
+        _id: Same,
+        name: Same,
+        programs: p -> {
+            name: Same,
+            supersets: (s, sets) -> {
+                _id: Same,
+                reps: SameInt,
+                exercises: e -> {
+                    sets: SameInt,
+                    reps: Same,
+                    extrainfo: Same,
+                    exerciseTemplateId: Same
+                }
+            }
+        }
+    });
 ```
 
