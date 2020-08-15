@@ -49,6 +49,12 @@ public function toCustomer(person : Person) : Customer
     });
 ```
 
+## Installation
+
+DataMap is a part of [DataClass](https://github.com/ciscoheat/dataclass). 
+
+`haxelib install dataclass`, then put `-lib dataclass` in your `.hxml` file.
+
 ## Substitution rules
 
 ### "Same" keyword
