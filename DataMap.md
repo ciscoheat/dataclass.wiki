@@ -27,7 +27,7 @@ public function toCustomer(person : Person) : Customer {
 ### Into this
 
 ```haxe
-import dataclass.DataMap.dataMap as dataMap;
+import dataclass.DataMap.dataMap;
 
 public function toCustomer(person : Person) : Customer
     return dataMap(person, {
